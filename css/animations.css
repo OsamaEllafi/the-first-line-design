@@ -1,0 +1,52 @@
+/* ==========================================================================
+   CSS Animations
+   ========================================================================== */
+
+/* Marquee Animation */
+.marquee-container {
+  display: flex;
+  width: max-content;
+  animation: scrollMarquee 20s linear infinite;
+}
+
+.marquee-content {
+  display: flex;
+  white-space: nowrap;
+}
+
+.marquee-text {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 8vw, 8rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--color-secondary);
+  padding: 0 2rem;
+}
+
+.marquee-text.filled {
+  color: var(--color-secondary);
+  -webkit-text-stroke: 0;
+}
+
+@keyframes scrollMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* Scrolls half the width to create seamless loop if duplicated */
+}
+
+/* Fade In Up */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.19, 1, 0.22, 1), transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Base utility for JS animations */
+.js-anim-hidden {
+  visibility: hidden;
+}

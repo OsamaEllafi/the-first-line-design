@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The First Line Design | Luxury Art Deco UI/UX</title>
+
+    <!-- Google Fonts: Playfair Display & Cabinet Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section theme-dark">
+            <div class="hero-bg-layer"></div>
+            <div class="container">
+                <h1 class="hero-heading">
+                    <div style="overflow: hidden;"><span class="hero-anim" style="display:block;">Refined.</span></div>
+                    <div style="overflow: hidden;"><span class="hero-anim text-gold" style="display:block;">Uncompromising.</span></div>
+                    <div style="overflow: hidden;"><span class="hero-anim" style="display:block;">Design.</span></div>
+                </h1>
+                <div class="anim-fade-up" style="max-width: 600px; margin-top: 2rem;">
+                    <p style="font-size: 1.2rem; margin-bottom: 2rem;">We are a luxury graphic & UI/UX design firm crafting memorable, editorial-style digital experiences for startups, enterprises, and creative agencies.</p>
+                    <a href="./portfolio.html" class="btn">View Our Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horizontal Marquee Section -->
+        <section class="marquee-section theme-gold" style="padding: 2rem 0;">
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <span class="marquee-text">Art Deco</span>
+                    <span class="marquee-text filled">Luxury</span>
+                    <span class="marquee-text">UI/UX</span>
+                    <span class="marquee-text filled">Branding</span>
+                    <!-- Duplicate for infinite loop -->
+                    <span class="marquee-text">Art Deco</span>
+                    <span class="marquee-text filled">Luxury</span>
+                    <span class="marquee-text">UI/UX</span>
+                    <span class="marquee-text filled">Branding</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview / Stats Section (Split Layout) -->
+        <section class="theme-light">
+            <div class="container layout-split">
+                <div class="split-content anim-fade-up">
+                    <h2 class="section-heading" style="margin-bottom: 1rem;">The First Line<br>of <span class="text-gold">Impact</span>.</h2>
+                    <div class="deco-line anim-line"></div>
+                    <p style="font-size: 1.1rem; margin-bottom: 2rem;">Symmetrical layouts, sharp lines, and layered transparencies. We bring the confidence of the art deco era into the modern digital space. Every detail is intentionally crafted to stand out.</p>
+                    <a href="./about.html" class="btn">Our Philosophy</a>
+                </div>
+
+                <div class="split-media anim-stagger-container stats-grid">
+                    <div class="stat-item anim-stagger-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Projects Delivered</div>
+                    </div>
+                    <div class="stat-item anim-stagger-item">
+                        <div class="stat-number">45</div>
+                        <div class="stat-label">Global Awards</div>
+                    </div>
+                    <div class="stat-item anim-stagger-item" style="grid-column: 1 / -1;">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Preview Section -->
+        <section class="theme-dark">
+            <div class="container">
+                <div class="layout-centered anim-fade-up" style="margin-bottom: 4rem;">
+                    <h2 class="section-heading">Selected <span class="text-gold">Works</span></h2>
+                    <div class="deco-line anim-line"></div>
+                    <p>A curated selection of our finest UI/UX and branding case studies.</p>
+                </div>
+
+                <div class="portfolio-filters anim-fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                </div>
+
+                <div class="portfolio-grid anim-stagger-container">
+                    <!-- Project 1 -->
+                    <a href="./case-studies.html" class="portfolio-item anim-stagger-item anim-img-reveal" data-category="ui-ux">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&q=80" alt="Project 1">
+                        <div class="portfolio-item-overlay">
+                            <h3>Aura FinTech</h3>
+                            <p>UI/UX Design</p>
+                        </div>
+                    </a>
+                    <!-- Project 2 -->
+                    <a href="./case-studies.html" class="portfolio-item anim-stagger-item anim-img-reveal" data-category="branding">
+                        <img src="https://images.unsplash.com/photo-1541462608143-67571c6738dd?w=800&q=80" alt="Project 2">
+                        <div class="portfolio-item-overlay">
+                            <h3>Vesper Hotels</h3>
+                            <p>Branding</p>
+                        </div>
+                    </a>
+                    <!-- Project 3 -->
+                    <a href="./case-studies.html" class="portfolio-item anim-stagger-item anim-img-reveal" data-category="ui-ux">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=800&q=80" alt="Project 3">
+                        <div class="portfolio-item-overlay">
+                            <h3>Lumina Enterprise</h3>
+                            <p>Dashboard UI</p>
+                        </div>
+                    </a>
+                    <!-- Project 4 -->
+                    <a href="./case-studies.html" class="portfolio-item anim-stagger-item anim-img-reveal" data-category="branding">
+                        <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?w=800&q=80" alt="Project 4">
+                        <div class="portfolio-item-overlay">
+                            <h3>Maison Editorial</h3>
+                            <p>Brand Identity</p>
+                        </div>
+                    </a>
+                    <!-- Project 5 -->
+                    <a href="./case-studies.html" class="portfolio-item anim-stagger-item anim-img-reveal" data-category="ui-ux">
+                        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800&q=80" alt="Project 5">
+                        <div class="portfolio-item-overlay">
+                            <h3>Crest Agency</h3>
+                            <p>Web Experience</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="layout-centered anim-fade-up" style="margin-top: 4rem;">
+                    <a href="./portfolio.html" class="btn">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Preview Section (Asymmetrical Layout) -->
+        <section class="theme-light">
+            <div class="container">
+                <h2 class="section-heading anim-fade-up" style="margin-bottom: 3rem;">Latest <span class="text-gold">Insights</span></h2>
+
+                <div class="blog-magazine-grid anim-stagger-container">
+                    <article class="blog-card featured anim-stagger-item">
+                        <div class="blog-image anim-img-reveal" style="height: 100%; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=80" alt="Blog Image" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">Insight — Oct 12, 2023</div>
+                            <h3 class="blog-title"><a href="./blog.html">The Resurgence of Art Deco in Modern Web Design</a></h3>
+                            <p style="margin-bottom: 2rem;">Exploring how geometric symmetry and rich color palettes are making a comeback in luxury digital experiences.</p>
+                            <a href="./blog.html" class="btn">Read Article</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card standard anim-stagger-item">
+                        <div class="blog-meta">Case Study — Sep 28, 2023</div>
+                        <h3 class="blog-title" style="font-size: 1.5rem;"><a href="./blog.html">Mastering Typography in High-End UI</a></h3>
+                        <p>Why font pairing makes or breaks a luxury brand's digital presence.</p>
+                    </article>
+
+                    <article class="blog-card standard anim-stagger-item">
+                        <div class="blog-meta">Agency — Aug 15, 2023</div>
+                        <h3 class="blog-title" style="font-size: 1.5rem;"><a href="./blog.html">Building Symmetrical Layouts with CSS Grid</a></h3>
+                        <p>Technical insights into our structural design process.</p>
+                    </article>
+
+                    <article class="blog-card standard anim-stagger-item">
+                        <div class="blog-meta">Trend — Jul 02, 2023</div>
+                        <h3 class="blog-title" style="font-size: 1.5rem;"><a href="./blog.html">The Death of Glassmorphism</a></h3>
+                        <p>Moving beyond trends to create timeless, confident interfaces.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer theme-dark">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h2 class="nav-logo" style="margin-bottom: 1rem;">FirstLine.</h2>
+                    <p style="opacity: 0.8; margin-bottom: 2rem; max-width: 300px;">A refined luxury design firm crafting unforgettable digital experiences.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./portfolio.html">Portfolio</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Behance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 The First Line Design. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP & ScrollTrigger CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="./js/main.js"></script>
+    <script src="./js/animations.js"></script>
+</body>
+</html>
